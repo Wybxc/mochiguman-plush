@@ -1,0 +1,252 @@
+{
+  "head": {
+    "X0": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 8.081988762881597,
+      "nonfinite": 0
+    },
+    "P80": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 8.544086337670056,
+      "nonfinite": 0
+    },
+    "P150": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 8.763269936364908,
+      "nonfinite": 0
+    },
+    "P220": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 9.003244813541098,
+      "nonfinite": 0
+    },
+    "P300": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 9.300365395711996,
+      "nonfinite": 0
+    },
+    "P500": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 10.17273017824726,
+      "nonfinite": 0
+    }
+  },
+  "head_fine": {
+    "X0": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 5.2376455408401235,
+      "nonfinite": 0
+    },
+    "P150": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 5.683330105912938,
+      "nonfinite": 0
+    }
+  },
+  "head_free": {
+    "X0": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 8.081988762881597,
+      "nonfinite": 0
+    },
+    "P150": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 8.763405825518014,
+      "nonfinite": 0
+    },
+    "P220": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 9.003434747026922,
+      "nonfinite": 0
+    },
+    "P300": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 9.300610975013319,
+      "nonfinite": 0
+    }
+  },
+  "ear": {
+    "X0": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8803191079670315,
+      "nonfinite": 0
+    },
+    "P50_vertical": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.832665690292468,
+      "nonfinite": 0
+    },
+    "P150_vertical": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.833600859344813,
+      "nonfinite": 0
+    },
+    "P350_vertical": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.579554267746873,
+      "nonfinite": 0
+    },
+    "P650_vertical": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.4480257488138521,
+      "nonfinite": 0
+    },
+    "V20_vertical_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8340121945869271,
+      "nonfinite": 0
+    },
+    "V20_tilt_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8370560671381567,
+      "nonfinite": 0
+    },
+    "V20_tip_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8379844746213322,
+      "nonfinite": 0
+    },
+    "V20_released_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8367605804849912,
+      "nonfinite": 0
+    },
+    "V20_vertical_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.834016481057477,
+      "nonfinite": 0
+    },
+    "V20_tilt_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8357790815627201,
+      "nonfinite": 0
+    },
+    "V20_tip_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8333293398245217,
+      "nonfinite": 0
+    },
+    "V20_released_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8340325518510352,
+      "nonfinite": 0
+    },
+    "V20_vertical_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8340162462524774,
+      "nonfinite": 0
+    },
+    "V20_tilt_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8356253230997989,
+      "nonfinite": 0
+    },
+    "V20_tip_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8314691212082834,
+      "nonfinite": 0
+    },
+    "V20_released_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8340257448495839,
+      "nonfinite": 0
+    },
+    "P50_tilt_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8349106251686975,
+      "nonfinite": 0
+    },
+    "P50_tip_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8355993495105809,
+      "nonfinite": 0
+    },
+    "P50_released_no_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8343682250876039,
+      "nonfinite": 0
+    },
+    "P50_tilt_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8338176563189962,
+      "nonfinite": 0
+    },
+    "P50_tip_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8326051393979321,
+      "nonfinite": 0
+    },
+    "P50_released_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8326680639778136,
+      "nonfinite": 0
+    },
+    "P50_tilt_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8336083686640652,
+      "nonfinite": 0
+    },
+    "P50_tip_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8312182623280769,
+      "nonfinite": 0
+    },
+    "P50_released_firm_stay": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 0.8326732217953674,
+      "nonfinite": 0
+    }
+  },
+  "ear_alternate": {
+    "X0": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 1.3189366589876748,
+      "nonfinite": 0
+    },
+    "V20": {
+      "nonadjacent_triangle_intersections": 0,
+      "example_pairs": [],
+      "min_3d_triangle_mm2": 1.252655368223288,
+      "nonfinite": 0
+    }
+  }
+}

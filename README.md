@@ -19,6 +19,19 @@
 
 完整 ZIP 安装/制作包可从仓库的 Releases 页面获取。现版已纳入耳部升级，不必使用旧 C 耳片或额外补充纸样。
 
+## 布料仿真研究（独立于正式制作版）
+
+V3.2 净纸样的第一轮 **35 组准静态布料仿真** 与 Blender Cloth 辅助试验已收录在 [simulation/](simulation/)。
+
+![模拟头壳及耳壳的轮廓拼接对照](simulation/Mochiguman_V3_2_Simulation_Overview.png)
+
+- [中文仿真报告](simulation/Mochiguman_V3_2_Simulation_Report.md)
+- [Blender 仿真工程（独立，含原生 Cloth 试验场景）](simulation/Mochiguman_30cm_V3_2_Simulation.blend)
+- [头部各压力状态](simulation/Mochiguman_V3_2_Head_Simulation.png) · [耳部填充与根衬对照](simulation/Mochiguman_V3_2_Ear_Simulation.png)
+- [复现源码及实际数值结果](simulation/source/README_CN.md) · [完整仿真包](https://github.com/Wybxc/mochiguman-plush/releases/tag/v3.2.0-sim.1)
+
+头壳在中等等效充胀下仍保留胶囊式微凹轮廓，耳壳自由鼓胀后厚度增加，根部支撑对立耳很关键。**材料、PP 棉和 C3 毡片尚未实测标定；没有做整只道具的联立动力学或实体试缝。** 仿真不替换正式 V3.2 纸样。
+
 ## 制作状态
 
 - 模型总高约 29.6 cm，头宽 25 cm。

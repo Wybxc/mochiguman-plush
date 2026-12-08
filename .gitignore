@@ -7,3 +7,7 @@ source/outputs/
 source/work/render/
 source/work/guide-review/
 source/work/pattern-review/
+
+simulation/source/outputs/
+simulation/source/work/render/
+simulation/source/work/guide-review/

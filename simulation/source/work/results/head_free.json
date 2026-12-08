@@ -1,0 +1,168 @@
+{
+  "QA": {
+    "vertices": 3828,
+    "triangles": 7652,
+    "pinned": 0,
+    "rest_area_mm2": 90137.74295563054,
+    "initial_volume_cm3": 2376.0850611295277,
+    "min_rest_triangle_mm2": 8.303641081537771,
+    "sample_pair_max_delta_mm": 0.0006302019315036489,
+    "sample_pair_rel_p95_pct": 0.008547713145617015,
+    "mass_g": 69.15475953194189
+  },
+  "cases": [
+    {
+      "label": "free_P150",
+      "iterations": 452,
+      "function_evaluations": 462,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "gradient_rms_N": 1.0445740017410934e-07,
+      "gradient_max_N": 7.497353820290096e-07,
+      "objective_N_mm": 11.456966128330448,
+      "parameters": {
+        "pressure_pa": 150.0,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "energy": {
+        "membrane_N_mm": 21.963573522878814,
+        "bend_N_mm": 0.6112855215026043,
+        "pressure_energy_N_mm": -11.117892916050971,
+        "gravity_N_mm": -0.0,
+        "root_bend_N_mm": 0.0,
+        "tip_load_N_mm": 0.0,
+        "volume_cm3": 2450.204347236534,
+        "effective_pressure_pa": 150.0,
+        "root_angle_deg": 0.0,
+        "head_contact_N_mm": 0.0,
+        "min_head_clearance_proxy_mm": null
+      },
+      "seconds": 1.72,
+      "metrics": {
+        "volume_cm3": 2450.204347236534,
+        "width_mm": 243.96284231107904,
+        "height_mm": 127.51272297155953,
+        "depth_mm": 121.75577080573737,
+        "length_abs_p95_pct": 6.00756484717202,
+        "tension_p95_pct": 5.954995099617011,
+        "area_over_10_pct": 0.0,
+        "area_over_15_pct": 0.0,
+        "max_length_abs_pct": 7.049599035715315,
+        "min_triangle_area_ratio": 0.961286257482914,
+        "mean_triangle_area_ratio": 1.0651722077318388,
+        "center_height_mm": 121.42341413981649,
+        "cheek_height_left_mm": 126.78932112595805,
+        "cheek_height_right_mm": 126.79772715587393,
+        "mean_cheek_height_mm": 126.79352414091599,
+        "front_waist_pct": 4.2353188283742815,
+        "mean_cheek_minus_center_mm": 5.370110001099505
+      }
+    },
+    {
+      "label": "free_P220",
+      "iterations": 382,
+      "function_evaluations": 395,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "gradient_rms_N": 1.6114213290516342e-07,
+      "gradient_max_N": 9.022181241917764e-07,
+      "objective_N_mm": 1.3775561784107069,
+      "parameters": {
+        "pressure_pa": 220.0,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "energy": {
+        "membrane_N_mm": 48.30455448014748,
+        "bend_N_mm": 0.5917866708532834,
+        "pressure_energy_N_mm": -47.518784972590055,
+        "gravity_N_mm": -0.0,
+        "root_bend_N_mm": 0.0,
+        "tip_load_N_mm": 0.0,
+        "volume_cm3": 2592.079538277664,
+        "effective_pressure_pa": 220.0,
+        "root_angle_deg": 0.0,
+        "head_contact_N_mm": 0.0,
+        "min_head_clearance_proxy_mm": null
+      },
+      "seconds": 1.47,
+      "metrics": {
+        "volume_cm3": 2592.079538277664,
+        "width_mm": 246.9977695723349,
+        "height_mm": 130.1200251540858,
+        "depth_mm": 125.20354484733338,
+        "length_abs_p95_pct": 8.889863330622516,
+        "tension_p95_pct": 8.889863330622516,
+        "area_over_10_pct": 0.10720265320141047,
+        "area_over_15_pct": 0.0,
+        "max_length_abs_pct": 10.119205099387063,
+        "min_triangle_area_ratio": 0.9791863991365437,
+        "mean_triangle_area_ratio": 1.101059487596413,
+        "center_height_mm": 124.53545829275845,
+        "cheek_height_left_mm": 129.55369333660408,
+        "cheek_height_right_mm": 129.538256333182,
+        "mean_cheek_height_mm": 129.54597483489306,
+        "front_waist_pct": 3.86775162139969,
+        "mean_cheek_minus_center_mm": 5.01051654213461
+      }
+    },
+    {
+      "label": "free_P300",
+      "iterations": 358,
+      "function_evaluations": 365,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "gradient_rms_N": 1.4742898177850536e-07,
+      "gradient_max_N": 8.914795738996508e-07,
+      "objective_N_mm": -22.97232916239436,
+      "parameters": {
+        "pressure_pa": 300.0,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "energy": {
+        "membrane_N_mm": 95.37872209818067,
+        "bend_N_mm": 0.5749669259323784,
+        "pressure_energy_N_mm": -118.9260181865074,
+        "gravity_N_mm": -0.0,
+        "root_bend_N_mm": 0.0,
+        "tip_load_N_mm": 0.0,
+        "volume_cm3": 2772.505121751219,
+        "effective_pressure_pa": 300.0,
+        "root_angle_deg": 0.0,
+        "head_contact_N_mm": 0.0,
+        "min_head_clearance_proxy_mm": null
+      },
+      "seconds": 1.37,
+      "metrics": {
+        "volume_cm3": 2772.505121751219,
+        "width_mm": 250.94945557946215,
+        "height_mm": 133.34876872067272,
+        "depth_mm": 129.25478807010305,
+        "length_abs_p95_pct": 12.562393679937234,
+        "tension_p95_pct": 12.562393679937234,
+        "area_over_10_pct": 37.03254623627233,
+        "area_over_15_pct": 0.0,
+        "max_length_abs_pct": 13.918672656780151,
+        "min_triangle_area_ratio": 1.0032577589396379,
+        "mean_triangle_area_ratio": 1.1463692089631023,
+        "center_height_mm": 128.56895786763133,
+        "cheek_height_left_mm": 132.93272380132407,
+        "cheek_height_right_mm": 132.91648576099522,
+        "mean_cheek_height_mm": 132.92460478115964,
+        "front_waist_pct": 3.276780036848133,
+        "mean_cheek_minus_center_mm": 4.355646913528318
+      }
+    }
+  ]
+}
