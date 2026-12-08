@@ -1,0 +1,136 @@
+{
+  "new": [
+    {
+      "side": "L",
+      "panel_count": 3,
+      "depth_mm": 17.0,
+      "closed_shell_volume_cm3": 20.089146750829084,
+      "signed_volume_mm3": 20089.146750829084,
+      "nonmanifold_edges": 0
+    },
+    {
+      "side": "R",
+      "panel_count": 3,
+      "depth_mm": 17.0,
+      "closed_shell_volume_cm3": 20.089146750829105,
+      "signed_volume_mm3": 20089.146750829106,
+      "nonmanifold_edges": 0
+    }
+  ],
+  "head_insert_root_mm": 32.0,
+  "gusset_max_net_width_mm": 14.0,
+  "ear_face_outer_net_mm": 120.09841947032837,
+  "ear_pair_lengths_mm": [
+    {
+      "a": "C1 front outer (each)",
+      "b": "C2 front long edge (each)",
+      "len_a": 120.09841947032837,
+      "len_b": 120.09841947032834,
+      "abs_diff": 2.842170943040401e-14
+    },
+    {
+      "a": "C1 back outer (each)",
+      "b": "C2 back long edge (each)",
+      "len_a": 120.09841947032837,
+      "len_b": 120.09841947032834,
+      "abs_diff": 2.842170943040401e-14
+    },
+    {
+      "a": "C1 L root",
+      "b": "B1 crown span",
+      "len_a": 31.999999999999996,
+      "len_b": 31.999995478349042,
+      "abs_diff": 4.521650954103507e-06
+    },
+    {
+      "a": "C1 L root",
+      "b": "B2 crown span",
+      "len_a": 31.999999999999996,
+      "len_b": 31.99999547834906,
+      "abs_diff": 4.521650936339938e-06
+    },
+    {
+      "a": "C1 R root",
+      "b": "B1 crown span",
+      "len_a": 31.999999999999996,
+      "len_b": 31.999995478349245,
+      "abs_diff": 4.521650751598827e-06
+    },
+    {
+      "a": "C1 R root",
+      "b": "B2 crown span",
+      "len_a": 31.999999999999996,
+      "len_b": 31.99999547834925,
+      "abs_diff": 4.521650748046113e-06
+    }
+  ],
+  "offset": {
+    "C1": {
+      "stitch_self_crossings": 0,
+      "cut_self_crossings": 0,
+      "seam_allowance_range_mm": [
+        7.999999999999993,
+        8.000000000000007
+      ]
+    },
+    "C2": {
+      "stitch_self_crossings": 0,
+      "cut_self_crossings": 0,
+      "seam_allowance_range_mm": [
+        7.977132187170718,
+        7.9999963248635675
+      ]
+    },
+    "C3": {
+      "stitch_self_crossings": 0,
+      "cut_self_crossings": 0
+    }
+  },
+  "ear_mesh_distortion": {
+    "C1": {
+      "area_2d_mm2": 6819.203,
+      "mean_area_change_pct": 3.509,
+      "area_ratio_p05": 1.0017,
+      "area_ratio_p95": 1.1052,
+      "length_dev_p95_pct": 10.588,
+      "length_dev_p99_pct": 11.913,
+      "length_dev_max_pct": 12.234,
+      "pct_area_over10": 7.285,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "C2": {
+      "area_2d_mm2": 2609.867,
+      "mean_area_change_pct": 0.777,
+      "area_ratio_p05": 1.0,
+      "area_ratio_p95": 1.0392,
+      "length_dev_p95_pct": 3.922,
+      "length_dev_p99_pct": 4.819,
+      "length_dev_max_pct": 5.02,
+      "pct_area_over10": 0.0,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    }
+  },
+  "status": "Geometric closed shell after basting; interior capacity is approximate, not PP cotton required amount or verified upright stiffness.",
+  "previous": [
+    {
+      "side": "L",
+      "panel_count": 2,
+      "depth_mm": 4.356619338583833,
+      "closed_shell_volume_cm3": 3.4316883143252683,
+      "signed_volume_mm3": 3431.6883143252685,
+      "nonmanifold_edges": 173
+    },
+    {
+      "side": "R",
+      "panel_count": 2,
+      "depth_mm": 4.356619338583833,
+      "closed_shell_volume_cm3": 3.4316883143252723,
+      "signed_volume_mm3": 3431.688314325272,
+      "nonmanifold_edges": 173
+    }
+  ],
+  "other_panels_exactly_equal": true,
+  "other_paper_geometry_equal": true
+}

@@ -1,0 +1,502 @@
+{
+  "version": "V3.2 geometry; no physical simulation or sewing test",
+  "world_bbox_mm": [
+    [
+      -125.0,
+      -62.749372219713386,
+      0.0
+    ],
+    [
+      125.0,
+      60.4999886109342,
+      296.3196247073991
+    ]
+  ],
+  "head_bbox_mm": [
+    [
+      -125.0,
+      -60.4999886109342,
+      129.00001176556384
+    ],
+    [
+      125.0,
+      60.4999886109342,
+      253.99998823443616
+    ]
+  ],
+  "pair_lengths_mm": [
+    {
+      "a": "B2 K0",
+      "b": "B1 K0",
+      "length_a": 325.28622,
+      "length_b": 325.28622,
+      "absdiff": 0.0,
+      "note": "夹耳根"
+    },
+    {
+      "a": "B1 K1",
+      "b": "A1 K1",
+      "length_a": 325.28622,
+      "length_b": 325.28631,
+      "absdiff": 0.0001,
+      "note": ""
+    },
+    {
+      "a": "A1 K2",
+      "b": "B3 K2",
+      "length_a": 325.28631,
+      "length_b": 325.28631,
+      "absdiff": 0.0,
+      "note": ""
+    },
+    {
+      "a": "B3 K3",
+      "b": "A2 K3",
+      "length_a": 325.28631,
+      "length_b": 325.28631,
+      "absdiff": 0.0,
+      "note": "返口"
+    },
+    {
+      "a": "A2 K4",
+      "b": "B2 K4",
+      "length_a": 325.28631,
+      "length_b": 325.28622,
+      "absdiff": 0.0001,
+      "note": ""
+    },
+    {
+      "a": "C1 front outer (each)",
+      "b": "C2 front long edge (each)",
+      "length_a": 120.09842,
+      "length_b": 120.09842,
+      "absdiff": 0.0,
+      "note": "侧围长边；根部开口"
+    },
+    {
+      "a": "C1 back outer (each)",
+      "b": "C2 back long edge (each)",
+      "length_a": 120.09842,
+      "length_b": 120.09842,
+      "absdiff": 0.0,
+      "note": "侧围长边；根部开口"
+    },
+    {
+      "a": "C1 L root",
+      "b": "B1 crown span",
+      "length_a": 32.0,
+      "length_b": 32.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "C1 L root",
+      "b": "B2 crown span",
+      "length_a": 32.0,
+      "length_b": 32.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "C1 R root",
+      "b": "B1 crown span",
+      "length_a": 32.0,
+      "length_b": 32.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "C1 R root",
+      "b": "B2 crown span",
+      "length_a": 32.0,
+      "length_b": 32.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "D front",
+      "b": "D back",
+      "length_a": 244.62269,
+      "length_b": 244.62269,
+      "absdiff": 0.0,
+      "note": "除上边 N"
+    },
+    {
+      "a": "E front (each)",
+      "b": "E back (each)",
+      "length_a": 142.8604,
+      "length_b": 142.8604,
+      "absdiff": 0.0,
+      "note": "根部不缝"
+    },
+    {
+      "a": "F front (each)",
+      "b": "F back (each)",
+      "length_a": 107.97411,
+      "length_b": 107.97411,
+      "absdiff": 0.0,
+      "note": "根部不缝"
+    },
+    {
+      "a": "E L root",
+      "b": "D L arm span",
+      "length_a": 27.0,
+      "length_b": 27.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "F L root",
+      "b": "D L leg span",
+      "length_a": 25.0,
+      "length_b": 25.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "E R root",
+      "b": "D R arm span",
+      "length_a": 27.0,
+      "length_b": 27.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "F R root",
+      "b": "D R leg span",
+      "length_a": 25.0,
+      "length_b": 25.0,
+      "absdiff": 0.0,
+      "note": "夹缝，双层根部"
+    },
+    {
+      "a": "D neck rim (2 x N)",
+      "b": "B3 neck ellipse",
+      "length_a": 128.0,
+      "length_b": 127.99351,
+      "absdiff": 0.00649,
+      "note": "表面联结，不在 B3 剪洞"
+    },
+    {
+      "a": "G front",
+      "b": "G back",
+      "length_a": 434.05569,
+      "length_b": 434.05569,
+      "absdiff": 0.0,
+      "note": "总周长（含返口）"
+    },
+    {
+      "a": "G front stitched",
+      "b": "G back stitched",
+      "length_a": 386.05569,
+      "length_b": 386.05569,
+      "absdiff": 0.0,
+      "note": "留返口"
+    }
+  ],
+  "distortion": {
+    "A1": {
+      "area_2d_mm2": 22417.207,
+      "mean_area_change_pct": 7.273,
+      "area_ratio_p05": 1.0129,
+      "area_ratio_p95": 1.1395,
+      "length_dev_p95_pct": 11.668,
+      "length_dev_p99_pct": 12.009,
+      "length_dev_max_pct": 12.35,
+      "pct_area_over10": 32.316,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "A2": {
+      "area_2d_mm2": 22417.207,
+      "mean_area_change_pct": 7.273,
+      "area_ratio_p05": 1.0129,
+      "area_ratio_p95": 1.1395,
+      "length_dev_p95_pct": 11.668,
+      "length_dev_p99_pct": 12.009,
+      "length_dev_max_pct": 12.35,
+      "pct_area_over10": 32.316,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "B1": {
+      "area_2d_mm2": 11677.524,
+      "mean_area_change_pct": 1.222,
+      "area_ratio_p05": 1.0,
+      "area_ratio_p95": 1.0544,
+      "length_dev_p95_pct": 6.378,
+      "length_dev_p99_pct": 6.794,
+      "length_dev_max_pct": 7.309,
+      "pct_area_over10": 0.0,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "B2": {
+      "area_2d_mm2": 11677.524,
+      "mean_area_change_pct": 1.222,
+      "area_ratio_p05": 1.0,
+      "area_ratio_p95": 1.0544,
+      "length_dev_p95_pct": 6.378,
+      "length_dev_p99_pct": 6.794,
+      "length_dev_max_pct": 7.309,
+      "pct_area_over10": 0.0,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "B3": {
+      "area_2d_mm2": 21973.602,
+      "mean_area_change_pct": 7.579,
+      "area_ratio_p05": 1.0125,
+      "area_ratio_p95": 1.1482,
+      "length_dev_p95_pct": 12.468,
+      "length_dev_p99_pct": 12.833,
+      "length_dev_max_pct": 13.211,
+      "pct_area_over10": 39.529,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "C1": {
+      "area_2d_mm2": 6819.203,
+      "mean_area_change_pct": 3.509,
+      "area_ratio_p05": 1.0017,
+      "area_ratio_p95": 1.1052,
+      "length_dev_p95_pct": 10.588,
+      "length_dev_p99_pct": 11.913,
+      "length_dev_max_pct": 12.234,
+      "pct_area_over10": 7.285,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "C2": {
+      "area_2d_mm2": 2609.867,
+      "mean_area_change_pct": 0.777,
+      "area_ratio_p05": 1.0,
+      "area_ratio_p95": 1.0392,
+      "length_dev_p95_pct": 3.922,
+      "length_dev_p99_pct": 4.819,
+      "length_dev_max_pct": 5.02,
+      "pct_area_over10": 0.0,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "D": {
+      "area_2d_mm2": 13546.601,
+      "mean_area_change_pct": 1.448,
+      "area_ratio_p05": 0.9192,
+      "area_ratio_p95": 1.0904,
+      "length_dev_p95_pct": 10.409,
+      "length_dev_p99_pct": 14.204,
+      "length_dev_max_pct": 20.133,
+      "pct_area_over10": 6.905,
+      "pct_area_over15": 0.773,
+      "degenerate": 0
+    },
+    "E": {
+      "area_2d_mm2": 6555.942,
+      "mean_area_change_pct": 2.159,
+      "area_ratio_p05": 0.9999,
+      "area_ratio_p95": 1.071,
+      "length_dev_p95_pct": 10.874,
+      "length_dev_p99_pct": 13.674,
+      "length_dev_max_pct": 17.135,
+      "pct_area_over10": 6.399,
+      "pct_area_over15": 0.456,
+      "degenerate": 0
+    },
+    "F": {
+      "area_2d_mm2": 4691.039,
+      "mean_area_change_pct": 1.946,
+      "area_ratio_p05": 0.9999,
+      "area_ratio_p95": 1.0787,
+      "length_dev_p95_pct": 9.873,
+      "length_dev_p99_pct": 11.924,
+      "length_dev_max_pct": 12.811,
+      "pct_area_over10": 4.647,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "G": {
+      "area_2d_mm2": 21365.95,
+      "mean_area_change_pct": -0.37,
+      "area_ratio_p05": 0.9775,
+      "area_ratio_p95": 1.0119,
+      "length_dev_p95_pct": 8.705,
+      "length_dev_p99_pct": 9.346,
+      "length_dev_max_pct": 10.283,
+      "pct_area_over10": 0.056,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "H1": {
+      "area_2d_mm2": 9068.774,
+      "mean_area_change_pct": 12.106,
+      "area_ratio_p05": 1.0806,
+      "area_ratio_p95": 1.1594,
+      "length_dev_p95_pct": 12.068,
+      "length_dev_p99_pct": 12.417,
+      "length_dev_max_pct": 13.086,
+      "pct_area_over10": 76.331,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "H2": {
+      "area_2d_mm2": 6431.042,
+      "mean_area_change_pct": 14.189,
+      "area_ratio_p05": 1.1059,
+      "area_ratio_p95": 1.1744,
+      "length_dev_p95_pct": 12.415,
+      "length_dev_p99_pct": 12.754,
+      "length_dev_max_pct": 13.179,
+      "pct_area_over10": 88.965,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "H3": {
+      "area_2d_mm2": 3925.197,
+      "mean_area_change_pct": 16.212,
+      "area_ratio_p05": 1.1321,
+      "area_ratio_p95": 1.189,
+      "length_dev_p95_pct": 12.646,
+      "length_dev_p99_pct": 12.976,
+      "length_dev_max_pct": 13.329,
+      "pct_area_over10": 97.056,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    },
+    "H4": {
+      "area_2d_mm2": 258.196,
+      "mean_area_change_pct": 7.191,
+      "area_ratio_p05": 1.0692,
+      "area_ratio_p95": 1.0742,
+      "length_dev_p95_pct": 7.853,
+      "length_dev_p99_pct": 7.908,
+      "length_dev_max_pct": 7.954,
+      "pct_area_over10": 0.0,
+      "pct_area_over15": 0.0,
+      "degenerate": 0
+    }
+  },
+  "offset_outline_check": {
+    "A1": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9602,
+        8.0361
+      ]
+    },
+    "A2": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9602,
+        8.0361
+      ]
+    },
+    "B1": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9614,
+        8.0268
+      ]
+    },
+    "B2": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9614,
+        8.0268
+      ]
+    },
+    "B3": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9633,
+        8.033
+      ]
+    },
+    "C1": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        8.0,
+        8.0
+      ]
+    },
+    "C2": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        7.9771,
+        8.0
+      ]
+    },
+    "C3": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    },
+    "D": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        8.0,
+        8.0
+      ]
+    },
+    "E": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        8.0,
+        8.0
+      ]
+    },
+    "F": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        8.0,
+        8.0
+      ]
+    },
+    "G": {
+      "seam_cross": 0,
+      "cut_cross": 0,
+      "SA_min_max": [
+        8.0,
+        8.0
+      ]
+    },
+    "H1": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    },
+    "H2": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    },
+    "H3": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    },
+    "H4": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    },
+    "J": {
+      "seam_cross": 0,
+      "cut_cross": 0
+    }
+  },
+  "eye_clearance_mm": {
+    "-1": 8.74,
+    "1": 8.74
+  },
+  "mesh_counts": {
+    "panels": 30,
+    "vertices": 282366,
+    "triangles": 549720
+  }
+}

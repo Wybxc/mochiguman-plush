@@ -1,0 +1,264 @@
+{
+  "version": "V3.2 integrated",
+  "print_pdf_pages": 14,
+  "page_mm_landscape": [
+    297,
+    210
+  ],
+  "calibration_bar_per_page_mm": [
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006,
+    50.000006
+  ],
+  "guide_pdf_pages": 7,
+  "master_svg_mm": [
+    850,
+    600
+  ],
+  "editable_pattern_groups": 17,
+  "actual_cut_piece_quantity": 33,
+  "pieces": {
+    "A1": {
+      "qty": 1,
+      "box_mm": [
+        316.4625,
+        111.5807
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "pdf_max_vector_error_mm": 3.303212508853903e-05,
+      "pdf_max_sewing_error_mm": 3.202924330736323e-05,
+      "svg_max_vector_error_mm": 6.747656954075865e-05,
+      "svg_max_sewing_error_mm": 5.390000001170847e-05
+    },
+    "A2": {
+      "qty": 1,
+      "box_mm": [
+        316.4625,
+        111.5807
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "pdf_max_vector_error_mm": 3.303212508853903e-05,
+      "pdf_max_sewing_error_mm": 3.202924330736323e-05,
+      "svg_max_vector_error_mm": 6.747656959760207e-05,
+      "svg_max_sewing_error_mm": 5.390000006855189e-05
+    },
+    "B1": {
+      "qty": 1,
+      "box_mm": [
+        333.9149,
+        63.8063
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "pdf_max_vector_error_mm": 2.8677508367991322e-05,
+      "pdf_max_sewing_error_mm": 2.5394230124931028e-05,
+      "svg_max_vector_error_mm": 9.125809935994766e-05,
+      "svg_max_sewing_error_mm": 8.64371172610845e-05
+    },
+    "B2": {
+      "qty": 1,
+      "box_mm": [
+        333.9149,
+        63.8063
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "pdf_max_vector_error_mm": 2.8677508311147903e-05,
+      "pdf_max_sewing_error_mm": 2.5394230048547684e-05,
+      "svg_max_vector_error_mm": 9.125809924626083e-05,
+      "svg_max_sewing_error_mm": 8.643711731792791e-05
+    },
+    "B3": {
+      "qty": 1,
+      "box_mm": [
+        318.8343,
+        109.5542
+      ],
+      "pages": [
+        8,
+        9
+      ],
+      "pdf_max_vector_error_mm": 3.1568514835100814e-05,
+      "pdf_max_sewing_error_mm": 3.20559894504413e-05,
+      "svg_max_vector_error_mm": 8.494161372141207e-05,
+      "svg_max_sewing_error_mm": 8.997528476584193e-05
+    },
+    "C1": {
+      "qty": 4,
+      "box_mm": [
+        62.9537,
+        62.6241
+      ],
+      "pages": [
+        10
+      ],
+      "pdf_max_vector_error_mm": 3.0449470180826665e-05,
+      "pdf_max_sewing_error_mm": 2.0140909420263142e-05,
+      "svg_max_vector_error_mm": 7.243823656466475e-05,
+      "svg_max_sewing_error_mm": 9.810604574411741e-05
+    },
+    "C2": {
+      "qty": 2,
+      "box_mm": [
+        134.3863,
+        30.0
+      ],
+      "pages": [
+        10
+      ],
+      "pdf_max_vector_error_mm": 2.1946306773656943e-05,
+      "pdf_max_sewing_error_mm": 2.8875928919092075e-05,
+      "svg_max_vector_error_mm": 7.407573531281741e-05,
+      "svg_max_sewing_error_mm": 4.9948806548627545e-05
+    },
+    "C3": {
+      "qty": 2,
+      "box_mm": [
+        26.0,
+        28.0
+      ],
+      "pages": [
+        10
+      ],
+      "pdf_max_vector_error_mm": 2.852419644838733e-05,
+      "svg_max_vector_error_mm": 4.970290473238492e-05
+    },
+    "D": {
+      "qty": 2,
+      "box_mm": [
+        98.0493,
+        104.0
+      ],
+      "pages": [
+        11
+      ],
+      "pdf_max_vector_error_mm": 2.0055080874215037e-05,
+      "pdf_max_sewing_error_mm": 3.222222223087101e-05,
+      "svg_max_vector_error_mm": 6.833071973488813e-05,
+      "svg_max_sewing_error_mm": 4.999999998744897e-05
+    },
+    "J": {
+      "qty": 1,
+      "box_mm": [
+        78.0,
+        54.0
+      ],
+      "pages": [
+        11
+      ],
+      "pdf_max_vector_error_mm": 3.1279489306257346e-05,
+      "svg_max_vector_error_mm": 4.757729334414762e-05
+    },
+    "E": {
+      "qty": 4,
+      "box_mm": [
+        60.135,
+        76.0008
+      ],
+      "pages": [
+        12
+      ],
+      "pdf_max_vector_error_mm": 2.912728032100631e-05,
+      "pdf_max_sewing_error_mm": 2.5372575812809828e-05,
+      "svg_max_vector_error_mm": 8.379401346303439e-05,
+      "svg_max_sewing_error_mm": 4.997904705916767e-05
+    },
+    "F": {
+      "qty": 4,
+      "box_mm": [
+        45.6372,
+        62.0007
+      ],
+      "pages": [
+        12
+      ],
+      "pdf_max_vector_error_mm": 2.8932045736951295e-05,
+      "pdf_max_sewing_error_mm": 3.1610311914676004e-05,
+      "svg_max_vector_error_mm": 6.507613547057645e-05,
+      "svg_max_sewing_error_mm": 4.980137568466603e-05
+    },
+    "G": {
+      "qty": 2,
+      "box_mm": [
+        192.2542,
+        115.3205
+      ],
+      "pages": [
+        13
+      ],
+      "pdf_max_vector_error_mm": 3.195361205143854e-05,
+      "pdf_max_sewing_error_mm": 2.9722222221195693e-05,
+      "svg_max_vector_error_mm": 7.715499933169667e-05,
+      "svg_max_sewing_error_mm": 4.99999999945544e-05
+    },
+    "H1": {
+      "qty": 2,
+      "box_mm": [
+        76.0,
+        76.0
+      ],
+      "pages": [
+        14
+      ],
+      "pdf_max_vector_error_mm": 2.651623826821492e-05,
+      "svg_max_vector_error_mm": 4.8268766278170006e-05
+    },
+    "H2": {
+      "qty": 2,
+      "box_mm": [
+        64.0,
+        64.0
+      ],
+      "pages": [
+        14
+      ],
+      "pdf_max_vector_error_mm": 2.670702784257628e-05,
+      "svg_max_vector_error_mm": 4.8356611042521536e-05
+    },
+    "H3": {
+      "qty": 2,
+      "box_mm": [
+        50.0,
+        50.0
+      ],
+      "pages": [
+        14
+      ],
+      "pdf_max_vector_error_mm": 2.621206895270234e-05,
+      "svg_max_vector_error_mm": 4.91400008115761e-05
+    },
+    "H4": {
+      "qty": 1,
+      "box_mm": [
+        21.0561,
+        16.0
+      ],
+      "pages": [
+        14
+      ],
+      "pdf_max_vector_error_mm": 2.5082465285208855e-05,
+      "svg_max_vector_error_mm": 4.999999998744897e-05
+    }
+  }
+}

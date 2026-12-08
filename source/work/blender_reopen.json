@@ -1,0 +1,64 @@
+{
+  "blender_version": "5.3.0",
+  "scene": "Mochiguman | 30 cm | V3.2",
+  "unit_system": "METRIC",
+  "scale_length": 1.0,
+  "assembled_mesh_count": 30,
+  "assembled_vertices": 282366,
+  "assembled_triangles": 549720,
+  "assembled_bbox_mm": [
+    [
+      -125.0,
+      -62.7494,
+      0.0
+    ],
+    [
+      125.0,
+      60.5,
+      296.3196
+    ]
+  ],
+  "shell_panels_with_seam_flags": 23,
+  "objects_with_pattern_UV": 30,
+  "closed_head_nonmanifold_edges": 0,
+  "closed_head_signed_volume_m3": 0.0023800101047446293,
+  "collections": {
+    "01  ASSEMBLED MOCKUP": {
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "02  STITCH GUIDES | show to inspect": {
+      "hidden_viewport": true,
+      "hidden_render": true
+    },
+    "03  FLAT PATTERNS | true scale | show and frame": {
+      "hidden_viewport": true,
+      "hidden_render": true
+    },
+    "04  CLOSED HEAD | welded duplicate for experiments": {
+      "hidden_viewport": true,
+      "hidden_render": true
+    },
+    "04b  CLOSED EARS | cavity inspection": {
+      "hidden_viewport": true,
+      "hidden_render": true
+    },
+    "05  STUDIO | cameras and lights": {
+      "hidden_viewport": false,
+      "hidden_render": false
+    }
+  },
+  "camera": "Camera 02 | THREE QUARTER",
+  "ears": [
+    {
+      "ear": "L",
+      "nonmanifold_edges": 0,
+      "closed_cavity_cm3": 20.089604245120263
+    },
+    {
+      "ear": "R",
+      "nonmanifold_edges": 0,
+      "closed_cavity_cm3": 20.089604245120263
+    }
+  ]
+}
